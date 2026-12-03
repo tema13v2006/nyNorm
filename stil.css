@@ -1,161 +1,248 @@
-
-        :root {
-            --wat: #ffffff;
-
-        }
-        
-        /* Плавная прокрутка страницы */
-        html {
-            scroll-behavior: smooth;
-        }
-
-        /* Общие стили */
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-        body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background-color: #121212;
-            color: var(--wat);
-            overflow-x: hidden; /* Защита от горизонтального скролла */
-        }
-
-        /* Шапка сайта (меню) */
-        header {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            padding: 20px 40px;
-            background-color: #1e1e1e;
-            border-bottom: 1px solid #333;
-            position: sticky;
-            top: 0;
-            z-index: 1000;
-        }
-        .logo {
-            font-size: 22px;
-            font-weight: bold;
-            color: #4CAF50;
-            text-transform: uppercase;
-            text-decoration: none;
-            cursor: pointer;
-        }
-        nav {
-            display: flex;
-            gap: 15px;
-        }
-        .header_txt {
-            color: var(--wat);
-            text-decoration: none;
-            padding: 8px 16px;
-            background-color: #2a2a2a;
-            border-radius: 4px;
-            transition: background 0.3s, color 0.3s;
-            font-size: 15px;
-        }
-        .header_txt:hover {
-            background-color: #4CAF50;
-            color: red;
-        }
-
-        /* Основной блок */
-        main {
-            max-width: 1200px;
-            margin: 20px auto;
-            padding: 0 20px;
-            flex: 1;
-        }
-
-        .section-title {
-            font-size: 24px;
-            margin: 40px 0 20px 0;
-            color: #4CAF50;
-            border-bottom: 2px solid #333;
-            padding-bottom: 10px;
-        }
-
-        /* Адаптивная сетка */
-        .media-grid {
-            display: grid;
-            /* Автоматически подстраивает размер карточек под экран */
-            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-            gap: 25px;
-        }
-        .media-card {
-            background-color: #1e1e1e;
-            border-radius: 8px;
-            overflow: hidden;
-            box-shadow: 0 4px 10px rgba(0,0,0,0.4);
-            border: 1px solid #2a2a2a;
-        }
-        .media-card video, 
-        .media-card img {
-            width: 100%;
-            height: 220px;
-            object-fit: cover;
-            display: block;
-        }
-        .media-info {
-            padding: 15px;
-        }
-        .media-info h3 {
-            font-size: 16px;
-            color: var(--wat);
-        }
-
-        .footer_txt {
-            display: flex;
-            justify-content: space-between;
-            text-decoration: none;
-            color: var(--wat);
-            
-        }
-
-        .footer_links {
-            background-color: #151414; /* Темно-серый фон */
-            color: #ffffff;            /* Белый текст */
-            padding: 5px;             /* Внутренние отступы */
-            text-align: center;        /* Выравнивание по центру */        
-        }
-        
-        .list_footer {
-            display: flex;
-            justify-content: center;   
-            gap: 25px;                
-            margin-bottom: 10px;      
-            flex-wrap: wrap;          
-        }
-
-        .list_footer a:hover {
-            color: var(--wat);
-            text-decoration: underline;
-        }
-
-        /* АДАПТИВНОСТЬ ДЛЯ ТЕЛЕФОНОВ (экраны меньше 768px) */
-        @media (max-width: 768px) {
-            header {
-                flex-direction: column; /* Логотип и меню встают друг под друга */
-                gap: 15px;
-                padding: 15px 20px;
-                text-align: center;
-            }
-            nav {
-                flex-wrap: wrap;
-                justify-content: center;
-                gap: 10px;
-            }
-            nav a {
-                margin-left: 0;
-                padding: 6px 12px;
-                font-size: 14px;
-            }
-            .section-title {
-                font-size: 20px;
-                margin: 30px 0 15px 0;
-            }
-            main {
-                padding: 0 10px; /* Уменьшаем отступы по бокам на узких экранах */
-            }
-        }
+                :root {
+                   --wat: #ffffff;
+               }
+               /* Плавная прокрутка страницы */
+               
+               html {
+                   scroll-behavior: smooth;
+               }
+               /* Общие стили */
+               
+               * {
+                   margin: 0;
+                   padding: 0;
+                   box-sizing: border-box;
+               }
+               
+               body {
+                   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+                   background-color: #121212;
+                   color: var(--wat);
+                   overflow-x: hidden;
+                   /* Защита от горизонтального скролла */
+               }
+               /* Шапка сайта (меню) */
+               
+               header {
+                   display: flex;
+                   justify-content: space-between;
+                   align-items: center;
+                   padding: 20px 40px;
+                   background-color: #1e1e1e;
+                   border-bottom: 1px solid #333;
+                   position: sticky;
+                   top: 0;
+                   z-index: 1000;
+               }
+               
+               .logo {
+                   font-size: 22px;
+                   font-weight: bold;
+                   color: #4CAF50;
+                   text-transform: uppercase;
+                   text-decoration: none;
+                   cursor: pointer;
+               }
+               
+               nav {
+                   display: flex;
+                   gap: 15px;
+               }
+               
+               .header_txt {
+                   color: var(--wat);
+                   text-decoration: none;
+                   padding: 8px 16px;
+                   background-color: #2a2a2a;
+                   border-radius: 4px;
+                   transition: background 0.3s, color 0.3s;
+                   font-size: 15px;
+               }
+               
+               .header_txt:hover {
+                   background-color: #4CAF50;
+                   color: red;
+               }
+               /* Основной блок */
+               
+               main {
+                   max-width: 1200px;
+                   margin: 20px auto;
+                   padding: 0 20px;
+                   flex: 1;
+               }
+               
+               .section-title {
+                   font-size: 24px;
+                   margin: 40px 0 20px 0;
+                   color: #4CAF50;
+                   border-bottom: 2px solid #333;
+                   padding-bottom: 10px;
+               }
+               /* Адаптивная сетка */
+               
+               .media-grid {
+                   display: grid;
+                   /* Автоматически подстраивает размер карточек под экран */
+                   grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+                   gap: 25px;
+               }
+               
+               .media-card-video,
+               .media-card {
+                   display: flex;
+                   flex-direction: column;
+                   gap: 16px;
+                   background-color: #1e1e1e;
+                   border-radius: 8px;
+                   overflow: hidden;
+                   box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
+                   border: 1px solid #2a2a2a;
+               }
+               
+               .media-card-video video,
+               .media-card img {
+                   width: 100%;
+                   height: 220px;
+                   object-fit: cover;
+                   display: block;
+               }
+               
+               .media-info {
+                   padding: 15px;
+               }
+               
+               .media-info h3 {
+                   font-size: 16px;
+                   color: var(--wat);
+               }
+               
+               .footer_txt {
+                   display: flex;
+                   justify-content: space-between;
+                   text-decoration: none;
+                   color: var(--wat);
+               }
+               
+               .footer_links {
+                   background-color: #151414;
+                   /* Темно-серый фон */
+                   color: #ffffff;
+                   /* Белый текст */
+                   padding: 5px;
+                   /* Внутренние отступы */
+                   text-align: center;
+                   /* Выравнивание по центру */
+               }
+               
+               .list_footer {
+                   display: flex;
+                   justify-content: center;
+                   gap: 25px;
+                   margin-bottom: 10px;
+                   flex-wrap: wrap;
+               }
+               
+               .list_footer a:hover {
+                   color: var(--wat);
+                   text-decoration: underline;
+               }
+               /* Стили модального окна */
+               
+               .modal {
+                   display: none;
+                   /* Скрыто по умолчанию */
+                   position: fixed;
+                   z-index: 2000;
+                   left: 0;
+                   top: 0;
+                   width: 100%;
+                   height: 100%;
+                   background-color: rgba(0, 0, 0, 0.9);
+                   justify-content: center;
+                   align-items: center;
+                   flex-direction: column;
+               }
+               
+               .modal-content-wrapper {
+                   display: flex;
+                   flex-direction: column;
+                   align-items: center;
+                   max-width: 90%;
+                   max-height: 90%;
+               }
+               
+               #modalImg {
+                   max-width: 100%;
+                   max-height: 70vh;
+                   border-radius: 8px;
+                   object-fit: contain;
+                   margin-bottom: 20px;
+                   box-shadow: 0 5px 25px rgba(0, 0, 0, 0.5);
+               }
+               
+               .close-modal {
+                   position: absolute;
+                   top: 20px;
+                   right: 30px;
+                   font-size: 45px;
+                   color: #fff;
+                   cursor: pointer;
+                   transition: color 0.3s;
+               }
+               
+               .close-modal:hover {
+                   color: #4CAF50;
+               }
+               
+               .modal-buttons {
+                   display: flex;
+                   gap: 12px;
+                   flex-wrap: wrap;
+                   justify-content: center;
+               }
+               
+               .modal-buttons button {
+                   background-color: #2a2a2a;
+                   color: white;
+                   border: 1px solid #444;
+                   padding: 10px 18px;
+                   border-radius: 6px;
+                   cursor: pointer;
+                   font-size: 14px;
+                   transition: background 0.3s, border-color 0.3s;
+               }
+               
+               .modal-buttons button:hover {
+                   background-color: #4CAF50;
+                   border-color: #4CAF50;
+               }
+               /* АДАПТИВНОСТЬ ДЛЯ ТЕЛЕФОНОВ (экраны меньше 768px) */
+               
+               @media (max-width: 768px) {
+                   header {
+                       flex-direction: column;
+                       /* Логотип и меню встают друг под друга */
+                       gap: 15px;
+                       padding: 15px 20px;
+                       text-align: center;
+                   }
+                   nav {
+                       flex-wrap: wrap;
+                       justify-content: center;
+                       gap: 10px;
+                   }
+                   nav a {
+                       margin-left: 0;
+                       padding: 6px 12px;
+                       font-size: 14px;
+                   }
+                   .section-title {
+                       font-size: 20px;
+                       margin: 30px 0 15px 0;
+                   }
+                   main {
+                       padding: 0 10px;
+                       /* Уменьшает отступы по бокам на узких экранах */
+                   }
+               }
