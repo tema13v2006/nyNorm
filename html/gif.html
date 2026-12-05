@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Гифки</title>
+    <link rel="shortcut icon" href="../images/HollowKnight.svg">
+    <link rel="stylesheet" href="../stil.css">
+    <link rel="stylesheet" href="../stilMoba.css">
+</head>
+<body id="home_Gif">
+    <header>
+        <div class="logo">
+            <a class="logo-a" href="#home_Gif">4&T</a>
+        </div>
+
+        <nav>
+            <!-- Само модальное окно (по умолчанию скрыто) -->
+            <div id="authModal" class="modal-overlay">
+                <div class="modal-window">
+                    <span class="close-auth-modal">&times;</span>
+                    
+                    <h3>Привет:)</h3>
+                    <p>Выбери действие:</p>
+                    
+                    <div class="auth-btn-group">
+                        <button id="loginOptionBtn" class="btn-login">Вход</button>
+                        <button id="registerOptionBtn" class="btn-register">Регистрация</button>
+                    </div>
+                    
+                </div>
+            </div>
+        </nav>
+
+        <button class="burger-btn" id="burgerBtn" aria-label="Открыть меню">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <div class="menu-overlay" id="menuOverlay"></div>
+        <nav class="nav-menu" id="navMenu">
+            <span class="close-menu-btn" id="closeMenuBtn">&times;</span>
+            
+            <button id="openHomeBtn" class="nav-trigger-btn">Главная</button>
+            <button id="openVideoBtn" class="nav-trigger-btn">Видео</button>
+            <button id="openImagBtn" class="nav-trigger-btn">Изображение</button>
+            
+            <!-- Кнопка, по которой пользователь кликает, чтобы открыть меню -->
+            <button id="openAuthModalBtn" class="auth-trigger-btn">Войти</button>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Секция Гифки -->
+        <h2 id="gifs" class="section-title">Гифки</h2>
+        <div class="media-grid">
+            <div class="media-card">
+                <a href="../GIF/Dance Cat GIF.gif">
+                    <img src="../GIF/Dance Cat GIF.gif" alt="gif">
+                </a>
+                <a href="../GIF/Happy Dance GIF by sillynub.gif">
+                    <img src="../GIF/Happy Dance GIF by sillynub.gif" alt="gif">
+                </a>
+            </div>
+            <div class="media-card">
+                <a href="../GIF/Dance Cats GIF.gif">
+                    <img src="../GIF/Dance Cats GIF.gif" alt="gif">
+                </a>
+                <a href="../GIF/skuba.gif">
+                    <img src="../GIF/skuba.gif" alt="gif">
+                </a>
+            </div>
+            <div class="media-card">
+                <a href="../GIF/Cat Love GIF.gif">
+                    <img src="../GIF/Cat Love GIF.gif" alt="gif">
+                </a>
+                <a href="../GIF/See Ya Dancing GIF by Créu Cat.gif">
+                    <img src="../GIF/See Ya Dancing GIF by Créu Cat.gif" alt="gif">
+                </a>
+            </div>
+        </div>
+
+        <!-- Модальное окно для гифок -->
+        <div id="gifModal" class="modal">
+            <span class="close-modal">&times;</span>
+            <div class="modal-content-wrapper">
+                <img id="modalImg" src="" alt="Гифка">
+                <div class="modal-buttons">
+                    <button id="downloadBtn">📥 Скачать</button>
+                    <button id="expandBtn">🔍 На весь экран</button>
+                    <button id="shareBtn">🔗 Поделиться</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="../skr.js"></script>
+    <script src="../js/skrVxod.js"></script>
+    <script src="../js/headerSkr.js"></script>
+    <script src="../js/perehodGif.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,60 @@
+@media (max-width: 768px) {
+    /* Показываем кнопку с 3 полосками */
+    .burger-btn {
+        display: flex;
+    }
+
+    /* Превращаем навигацию в выезжающую боковую панель */
+    .nav-menu {
+        position: fixed;
+        top: 0;
+        right: -100%; /* Полностью спрятано за правым краем экрана */
+        width: 260px;
+        height: 100vh;
+        background-color: #333;
+        box-shadow: -4px 0 15px rgba(0, 0, 0, 0.15);
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 60px 25px 25px 25px;
+        gap: 20px;
+        transition: right 0.3s ease-in-out; /* Плавный выезд */
+        z-index: 1001;
+    }
+
+    /* Класс, который JS будет добавлять при нажатии */
+    .nav-menu.active {
+        right: 0; /* Меню выезжает на экран */
+    }
+
+    /* Крестик внутри меню */
+    .close-menu-btn {
+        display: block;
+        position: absolute;
+        top: 15px;
+        right: 20px;
+        font-size: 32px;
+        color: #777;
+        cursor: pointer;
+    }
+
+    .auth-trigger-btn {
+        width: 100%; /* Растягиваем кнопку на всю ширину панели */
+        text-align: center;
+    }
+
+    /* Затемнение остальной части страницы */
+    .menu-overlay {
+        display: none;
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(0, 0, 0, 0.5);
+        z-index: 1000;
+    }
+
+    .menu-overlay.active {
+        display: block;
+    }
+}

@@ -8,7 +8,8 @@ document.addEventListener('DOMContentLoaded', () => {
     const downloadBtn = document.getElementById('downloadBtn');
     const expandBtn = document.getElementById('expandBtn');
     const shareBtn = document.getElementById('shareBtn');
-
+    const header = document.querySelector('.header');
+    
     let currentGifSrc = '';
 
     // Открытие модалки при клике на гифку в сетке
@@ -83,4 +84,5 @@ document.addEventListener('DOMContentLoaded', () => {
             window.location.href = `html/player.html?src=${encodeURIComponent(videoSrc)}`;
         });
     });
+
 });

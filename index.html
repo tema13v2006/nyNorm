@@ -4,21 +4,58 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My</title>
+    <title>4&T</title>
     <link rel="shortcut icon" href="images/HollowKnight.svg">
     <link rel="stylesheet" href="stil.css">
+    <link rel="stylesheet" href="stilMoba.css">
 </head>
 
 <body id="home">
 
     <!-- Верхняя менюшка с логотипом и кнопками -->
     <header>
-        <a href="#home" class="logo">4&T</a>
+        <div class="logo">
+            <a class="logo-a" href="#home">4&T</a>
+        </div>
+        
         <nav>
-            <a class="header_txt" href="#home">Главная</a>
-            <a class="header_txt" href="#videos">Видео</a>
-            <a class="header_txt" href="#gifs">Гифки</a>
+            <!-- Само модальное окно (по умолчанию скрыто) -->
+            <div id="authModal" class="modal-overlay">
+                <div class="modal-window">
+                    <span class="close-auth-modal">&times;</span>
+                    
+                    <h3>Привет:)</h3>
+                    <p>Выбери действие:</p>
+                    
+                    <div class="auth-btn-group">
+                        <button id="loginOptionBtn" class="btn-login">Вход</button>
+                        <button id="registerOptionBtn" class="btn-register">Регистрация</button>
+                    </div>
+                    
+                </div>
+            </div>
         </nav>
+        
+        <button class="burger-btn" id="burgerBtn" aria-label="Открыть меню">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        
+        <!-- Полупрозрачный фон при открытом мобильном меню -->
+        <div class="menu-overlay" id="menuOverlay"></div>
+        <nav class="nav-menu" id="navMenu">
+            <span class="close-menu-btn" id="closeMenuBtn">&times;</span>
+            
+            <button id="openHomeBtn" class="nav-trigger-btn">Главная</button>
+            <button id="openVideoBtn" class="nav-trigger-btn">Видео</button>
+            <button id="openGifBtn" class="nav-trigger-btn">Гифки</button>
+            <button id="openImagBtn" class="nav-trigger-btn">Изображение</button>
+            
+            <!-- Кнопка, по которой пользователь кликает, чтобы открыть меню -->
+            <button id="openAuthModalBtn" class="auth-trigger-btn">Войти</button>
+        </nav>
+
     </header>
 
     <!-- Основной блок с контентом -->
@@ -28,37 +65,37 @@
         <h2 id="videos" class="section-title">Видео</h2>
         <div class="media-grid">
             <div class="media-card-video">
-                <a href="images/r2.mp4">
+                <a href="video/r2.mp4">
                     <video>
-                        <source src="images/r2.mp4" type="video/mp4">
+                        <source src="video/r2.mp4" type="video/mp4">
                         Ваш браузер не поддерживает видео.
                     </video>
                 </a>
-                <a href="GIF/SKUBBA.mp4">
+                <a href="video/SKUBBA.mp4">
                     <video>
-                        <source src="GIF/SKUBBA.mp4" type="video/mp4">
-                        Ваш браузер не поддерживает видео.
-                    </video>
-                </a>
-            </div>
-            <div class="media-card-video">
-                <a href="GIF/kate.mp4">
-                    <video>
-                        <source src="GIF/kate.mp4" type="video/mp4">
-                        Ваш браузер не поддерживает видео.
-                    </video>
-                </a>
-                <a href="GIF/skubapr.mp4">
-                    <video>
-                        <source src="GIF/skubapr.mp4" type="video/mp4">
+                        <source src="video/SKUBBA.mp4" type="video/mp4">
                         Ваш браузер не поддерживает видео.
                     </video>
                 </a>
             </div>
             <div class="media-card-video">
-                <a href="GIF/grusti.mp4">
+                <a href="video/kate.mp4">
                     <video>
-                        <source src="GIF/grusti.mp4" type="video/mp4">
+                        <source src="video/kate.mp4" type="video/mp4">
+                        Ваш браузер не поддерживает видео.
+                    </video>
+                </a>
+                <a href="video/skubapr.mp4">
+                    <video>
+                        <source src="video/skubapr.mp4" type="video/mp4">
+                        Ваш браузер не поддерживает видео.
+                    </video>
+                </a>
+            </div>
+            <div class="media-card-video">
+                <a href="video/grusti.mp4">
+                    <video>
+                        <source src="video/grusti.mp4" type="video/mp4">
                         Ваш браузер не поддерживает видео.
                     </video>
                 </a>
@@ -94,6 +131,26 @@
             </div>
         </div>
 
+        <!-- Фотографии и арты -->
+        <h2 id="images" class="section-title">Изображения</h2>
+        <div class="media-grid">
+            <div class="media-card">
+                <a href="images/fav.svg">
+                    <img src="images/fav.svg" alt="">
+                </a>
+            </div>
+            <div class="media-card">
+                <a href="images/mama.jpg">
+                    <img src="images/mama.jpg" alt="">
+                </a>
+            </div>
+            <div class="media-card">
+                <a href="images/ohbli.svg">
+                    <img src="images/ohbli.svg" alt="">
+                </a>
+            </div>
+        </div>
+
         <!-- Модальное окно для гифок -->
         <div id="gifModal" class="modal">
             <span class="close-modal">&times;</span>
@@ -109,8 +166,12 @@
 
     </main>
 
+    <script src="js/skrVxod.js"></script>
     <script src="skr.js"></script>
+    <script src="js/headerSkr.js"></script>
+    <script src="js/perehodHome.js"></script>
 
+    <!-- Футер и ссылки на сайты -->
     <footer class="footer_links">
         <div class="list_footer">
             <a class="footer_txt" href="https://www.tiktok.com/@tetra_xxx">TikTok</a>
